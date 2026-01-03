@@ -1,0 +1,247 @@
+/* 🌟 General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 🌈 Body and Base Styles */
+body {
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #dfe9f3, #ffffff);
+    color: #111;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 💫 Header */
+header {
+    background: linear-gradient(90deg, #00b09b, #96c93d);
+    color: black;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    border-bottom: 3px solid rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    font-weight: 900;
+    color: black;
+    background: rgba(255,255,255,0.5);
+    padding: 6px 15px;
+    border-radius: 10px;
+    display: inline-block;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.15);
+}
+
+header nav {
+    margin-top: 10px;
+}
+
+header nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+header nav a:hover {
+    background: rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+}
+
+/* 📄 Main Content */
+main {
+    flex: 1;
+    max-width: 950px;
+    width: 90%;
+    margin: 50px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* 🧾 Form Styling */
+.form-container {
+    max-width: 420px;
+    margin: auto;
+}
+
+h1, h2 {
+    color: #009879;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #222;
+}
+
+input, button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #bbb;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    font-size: 15px;
+    color: black;
+}
+
+input:focus {
+    border-color: #00b09b;
+    box-shadow: 0 0 10px rgba(0,176,155,0.3);
+    outline: none;
+}
+
+/* ✨ Button Styling */
+button {
+    background: linear-gradient(90deg, #00b09b, #96c93d);
+    color: black;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    margin-top: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #00a08b, #7dbb32);
+    transform: translateY(-2px);
+}
+
+/* 📊 Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: linear-gradient(90deg, #00b09b, #96c93d);
+    color: black;
+    padding: 14px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    color: #111;
+}
+
+tr:nth-child(even) {
+    background: #f4f8f6;
+}
+
+tr:hover {
+    background: #e6f9f2;
+    transition: background 0.3s ease;
+}
+
+/* 💹 Profit & Loss */
+.profit {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.loss {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* 🧮 Action Buttons (Edit/Delete) */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.action-buttons a {
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* ✏️ Edit Button */
+.edit-btn {
+    background: linear-gradient(90deg, #00b09b, #96c93d);
+}
+.edit-btn:hover {
+    background: linear-gradient(90deg, #00927d, #7dbb32);
+    transform: translateY(-2px);
+}
+
+/* 🗑️ Delete Button */
+.delete-btn {
+    background: linear-gradient(90deg, #e53935, #e35d5b);
+}
+.delete-btn:hover {
+    background: linear-gradient(90deg, #c62828, #d32f2f);
+    transform: translateY(-2px);
+}
+
+/* ⚠️ Flash Messages */
+.flash {
+    color: #e74c3c;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+/* ⚓ Footer */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background: linear-gradient(90deg, #1f4037, #99f2c8);
+    color: black;
+    font-size: 14px;
+    margin-top: auto;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+}
+
+footer a {
+    color: #00695c;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #004d40;
+    text-decoration: underline;
+}
+
+/* 🎞️ Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
